@@ -1,2 +1,5 @@
-# notion-
-notion installation  uses and shortcuts
+# isntallation
+```bash
+sudo snap install notion-desktop
+```
+
